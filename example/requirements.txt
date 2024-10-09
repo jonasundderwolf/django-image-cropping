@@ -1,5 +1,5 @@
 -e .
-easy_thumbnails==2.8.1
+easy_thumbnails==2.8.5
 WebTest==3.0.0
 django-webtest==1.9.9
 coverage==5.5
